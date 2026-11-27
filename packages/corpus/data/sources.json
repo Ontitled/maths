@@ -5,6 +5,7 @@
       "repository": "google-deepmind/formal-conjectures",
       "commit": "f606af160664c5a10952e9a957b100a1cd45bbeb",
       "license": "Apache-2.0",
+      "dataset": "formal-conjectures.jsonl",
       "records": 5327,
       "by_status": {
         "known_missing_proof": 3394,
@@ -14,25 +15,44 @@
         "textbook": 255,
         "research solved": 3139,
         "research open": 1933
+      }
+    },
+    {
+      "name": "The Online Encyclopedia of Integer Sequences",
+      "repository": "oeis/oeisdata",
+      "commit": "091a90f51479669655f4e46343867ea2abd5d4ff",
+      "license": "CC-BY-SA-4.0",
+      "dataset": [
+        "oeis-conjectures-01.jsonl",
+        "oeis-conjectures-02.jsonl",
+        "oeis-conjectures-03.jsonl",
+        "oeis-conjectures-04.jsonl"
+      ],
+      "records": 26627,
+      "by_status": {
+        "needs_statement": 26627
       },
-      "by_collection": {
-        "Arxiv": 140,
-        "Books": 42,
-        "ErdosProblems": 3007,
-        "GreensOpenProblems": 313,
-        "HilbertProblems": 9,
-        "Kourovka": 11,
-        "LittProblems": 4,
-        "Mathoverflow": 30,
-        "Millennium": 25,
-        "OEIS": 603,
-        "OpenQuantumProblems": 50,
-        "OptimizationConstants": 34,
-        "Other": 41,
-        "Paper": 235,
-        "Wikipedia": 717,
-        "WrittenOnTheWallII": 66
+      "by_confidence": {
+        "high": 10766,
+        "medium": 11881,
+        "question": 3980
+      }
+    },
+    {
+      "name": "Erd\u0151s Problems community database",
+      "repository": "teorth/erdosproblems",
+      "commit": "3d9fd1caec27bb400ff4a92a513a29965bd99695",
+      "license": "Apache-2.0",
+      "dataset": "erdos-unformalized.jsonl",
+      "records": 87,
+      "by_status": {
+        "needs_statement": 87
       }
     }
-  ]
+  ],
+  "totals": {
+    "records": 32041,
+    "open_or_candidate": 28647,
+    "known_missing_proof": 3394
+  }
 }
