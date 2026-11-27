@@ -1,0 +1,134 @@
+id,class,reason
+oeis-a000172-4-53f7c194147d,proved_since,Statement itself records Sun's conjecture as proved (Blanco Gomez link).
+oeis-a001040-1-c7359717bb75,proved_since,Later entry comment: the open rook tour conjecture is proved in Wang and Dong (2026).
+oeis-a002071-2-cae6e686241f,noise,Conditional values assuming the effective abc conjecture; not a standalone conjecture.
+oeis-a003121-1-20f0de8885d4,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a005278-1-35e81d4b8b63,noise,Conditional implication assuming strong Goldbach; no conjecture stated.
+oeis-a006716-1-6a651fdbadeb,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a008364-4-b1342ee741b0,proved_since,Statement records Detlefs' second conjecture as true.
+oeis-a014577-1-6d9a4901049e,genuine_open,Following entry lines give the conjectured trajectory system and generation rule; unresolved.
+oeis-a022558-1-3795179c10f6,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a026083-1-d4699c31d9c2,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a030063-1-f9070342b0c6,proved_since,"Nonexistence of Diophantine quintuples proved by He, Togbe and Ziegler, Trans. Amer. Math. Soc. 371 (2019)."
+oeis-a035263-3-8c4ff6798c6c,proved_since,"Later entry comment: conjecture proved by Jean-Paul Allouche, Dec 21 2013."
+oeis-a045637-1-04d6253c746c,noise,"'Infinite under the Bunyakovsky conjecture' - conditional remark, no conjecture stated."
+oeis-a049425-1-da74de2d0b65,proved_since,Later formula block in entry concludes the conjecture is true.
+oeis-a052736-1-6c55b0b48f4a,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a055496-1-5326f4c69782,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a059138-1-717d4649f5dc,genuine_open,Barker header followed by explicit conjectured formulas/recurrence/GF in entry; unresolved.
+oeis-a061347-1-c5c814099570,noise,Editorial warning about offset ambiguity; no conjecture stated.
+oeis-a064413-3-d2f29b4f31ae,genuine_open,Ordowski density conjecture still labeled Conjecture in entry; EKG theorems do not resolve it.
+oeis-a066753-1-c198ba5a4925,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a068540-1-67c93a63fc79,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a071111-1-c5f304db653c,proved_since,Statement records the conjecture as proved by Herzig.
+oeis-a072939-3-b191db275b2c,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a074772-1-557225f97156,disproved,"Statement explicitly marks the conjecture false, with plot reference."
+oeis-a076620-1-48af35560a79,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a078537-1-93e706cb3662,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a080441-2-19bd407f7f41,genuine_open,"Original 2n-1 digit conjecture is false, but the sampled line states the refined 2^(n-1)+1 digit conjecture, verified only to a(12); unresolved."
+oeis-a082758-1-67f9515db68c,proved_since,Later entry note states the conjecture is true.
+oeis-a084700-1-2d379d148fad,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a086766-4-9f3c93fedf7f,genuine_open,Entry theorem covers a(10^m)=0 only for m=2..275; smallest nonzero m remains open.
+oeis-a088201-3-90c146105795,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a090081-1-f3ed275371a6,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a091943-1-4c2429429409,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a094336-1-dd589b1cc9b7,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a096858-2-84eed797db5a,unclear,'In some sense this triangle is optimal' is too vague to pin a precise unresolved proposition.
+oeis-a100098-1-e26fa0f28c44,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a103311-2-f93f53964599,proved_since,Statement records the conjecture as proved by an autonomous AI agent with a Lean proof.
+oeis-a105887-3-403fb7b66db2,genuine_open,Table row is part of Artin-conjecture density proportions; entry gives precise asymptotic proportions; unresolved.
+oeis-a109038-1-8803b8e8c5f8,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a111311-1-59a512dbcfb8,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a114187-2-06ed6eb8bbb3,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a117729-2-4f941236a48a,genuine_open,Preceding entry line states the conjecture; sampled line gives finite verification only (to 10^9); unresolved.
+oeis-a121053-1-7f1f9f063c64,proved_since,"Entry theorem/comments answer the ratio question: exactly half the terms are primes in the limit, so the primes/composites ratio tends to 1."
+oeis-a124116-1-345467d00e0d,noise,"'Infinite under Dickson's conjecture' - conditional remark, no conjecture stated."
+oeis-a126769-1-379f1c6f481e,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a129786-1-94ab2be85751,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a133266-1-bd899bc87eb4,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a136289-4-a010323a9e69,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a139557-1-cfc7c4640b57,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a143510-3-ccbf76df4270,genuine_open,Preceding entry line states the conjecture; sampled line gives finite verification for first 26 terms; unresolved.
+oeis-a146296-1-f4012f54dbff,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a154411-1-8cd5cb9289fc,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a158509-1-8fe49fdc982d,proved_since,"Later entry comment states the conjecture is true, with proof."
+oeis-a161681-2-3c9ae3f8b1d4,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a165556-1-0f573554925a,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a169598-1-45c17a43beda,proved_since,Later entry comment: the conjecture is evident and can be proved as in A169599.
+oeis-a173817-1-a5f253c3127b,noise,Descriptive mention of Gilbreath's conjecture; no conjecture stated in this entry.
+oeis-a176268-1-ede60ec92db4,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a178207-1-d33cdbc6fa71,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a180346-2-4803f4580fe4,proved_since,Statement records the conjecture as verified: there are no other terms.
+oeis-a182435-1-4561d7bca7d4,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a184628-1-125e60bc9d51,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a187114-1-bf8191b109ca,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a188630-2-5398c5240f78,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a191531-1-9d311fb023cf,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a193654-1-42ef455c50f8,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a197521-1-76fc9e4caf9b,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a201261-1-0cd787a1275f,noise,"'Infinite under the Bateman-Horn-Stemmler conjecture' - conditional remark, no conjecture stated."
+oeis-a204214-1-271a85b03ec9,genuine_open,Barker header followed by explicit conjectured GF/recurrence in entry; unresolved.
+oeis-a207596-1-3eab577d2ea2,genuine_open,Barker header followed by explicit conjectured GF/recurrence in entry; unresolved.
+oeis-a210101-1-d5ec299ff08f,genuine_open,Barker header followed by explicit conjectured GF/recurrence in entry; unresolved.
+oeis-a212344-3-4ea2ff332d28,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a214551-1-dbdd4d61fb3e,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a216557-1-34b0d612c4fb,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a218656-3-ee51260a1cf4,disproved,Sampled line introduces x^8+y^8 and x^16+y^16 analogues; entry lists small exceptions for both (x^2/x^4 analogues remain open).
+oeis-a220167-1-827003c64d28,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a222955-1-d4983f36a967,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a224671-1-eb7cc26393dc,genuine_open,Barker header followed by explicit conjectured GF/recurrence in entry; unresolved.
+oeis-a226318-1-0de328e47557,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a227627-1-d9a8ec955287,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a228615-1-a362b285c1d3,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a229878-2-afe674725ee3,genuine_open,Following entry line gives Sun's general finite-field conjecture; unresolved.
+oeis-a303769-1-b8c4e59d592b,genuine_open,Later entry comment states equivalence of the definitions is still conjectural.
+oeis-a306198-2-49ae8f30dbe1,genuine_open,Preceding entry lines give the Artin-type asymptotic conjecture; unresolved.
+oeis-a307121-1-1c7524a96303,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a308621-1-592fcd736157,genuine_open,Resta's nonrepresentation note covers a narrower form (2^c*250^d) than the conjecture (independent 2^c*5^(3d)); conjecture stands.
+oeis-a309663-1-d21aeae01f4b,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a313153-2-2b2275aa2271,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a315644-2-696c4fec06ec,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a318894-1-e3dbdf9aa3ac,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a320884-1-956e21498b58,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a322844-1-079f5dc74295,genuine_open,Following entry lines give two explicit conjectures; unresolved.
+oeis-a325524-1-ab79ba9c8482,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a327271-1-79658bbc0e8a,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a329076-1-76be6d7dbbd3,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a330445-1-990e4792920b,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a332787-2-a077d66991c2,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a334592-1-18bf893d80aa,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a336555-1-fb876c6de37d,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a338052-1-3de7bfe211f6,unclear,Entry offers competing approximations n(1-1/50) vs n(1-c/log n); no precise unresolved proposition.
+oeis-a339769-1-0262a960011f,unclear,'Appears to be linear/quadratic' with large oscillations; no precise asymptotic proposition.
+oeis-a341379-1-ca4e617b8de9,genuine_open,Following entry lines give two explicit conjectures; unresolved.
+oeis-a343411-2-c08b4fa36ee7,genuine_open,Preceding entry line states a(n)>0; sampled line is finite verification only; unresolved.
+oeis-a345262-1-95b2c73651f8,proved_since,Statement records Adams' conjecture as subsequently proven by Quillen.
+oeis-a347313-1-526b11a73eb4,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a349106-1-df578c0efb24,proved_since,"Statement: conjectured by Kurkov, proved by Alekseyev."
+oeis-a350553-1-2945a5f9c333,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a352322-1-ebaf73671ecd,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a354223-1-f1cbd2f3fe92,genuine_open,First sentence states a definite run pattern; unresolved (secondary 'fractal property?' wording aside).
+oeis-a355785-1-c0d3bf324ef5,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a357388-1-65ad944b0323,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a358820-1-fce0aadda957,proved_since,Later entry comment gives an argument that the sequence is a permutation.
+oeis-a360921-2-83d77f3530cb,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a362465-1-0cce83b657ce,noise,'Inspired by a conjecture' - no conjecture statement extracted.
+oeis-a363793-1-c2980303456a,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a365000-1-2691dd433fa3,genuine_open,Following entry lines include 'Sequence is a permutation of natural numbers'; unresolved.
+oeis-a367213-1-0178ebe0af19,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a369871-1-bf3c2ec0419a,proved_since,"Later entry comment states the conjecture is true, with proof."
+oeis-a372555-1-fffd39891fbe,noise,Pointer to conjectures in A372556/A372561; no conjecture stated here.
+oeis-a374486-1-77a6fe844f87,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a376461-2-41fd1a8b71a9,genuine_open,"Supercongruences in entry are proved, but the sampled constant-term conjecture remains unresolved."
+oeis-a378616-1-041b11de3045,proved_since,"Elementary proof: prime(n)-1 is an even prime power iff it is a power of 2, i.e. prime(n) is a Fermat prime (A159611); converse immediate."
+oeis-a380573-1-aaa1c88a994a,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a382624-1-5b55f91b9ced,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a384930-1-e8e6be74ea36,noise,Conditional note beginning 'if the conjectures ... are true'; no standalone conjecture.
+oeis-a387054-1-a66c309a8f94,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a389646-2-25dcdff43491,genuine_open,Entry context states Erdos's n^2/25 conjecture; sampled line gives finite attainment evidence only; unresolved.
+oeis-a391828-1-575da792e1b1,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a393880-1-cb00ffa1e073,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a396081-1-5a397d6122c3,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a397323-1-4f8d4b673d54,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a399155-2-e92da2b856fd,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."
+oeis-a401106-1-9de6931b67d7,genuine_open,"OEIS entry states an unresolved conjecture/question; no proof, disproof, or resolution recorded in entry context."

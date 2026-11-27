@@ -2,15 +2,15 @@
   "totals": {
     "records": 32041,
     "unique_ids": 32041,
-    "open_or_candidate": 28621
+    "open_or_candidate": 28591
   },
   "by_status": {
     "solved": 311,
-    "known_missing_proof": 3093,
+    "known_missing_proof": 3111,
     "statement_review": 1905,
     "open": 28,
-    "needs_statement": 26688,
-    "archived": 16
+    "needs_statement": 26658,
+    "archived": 28
   },
   "by_collection": {
     "Arxiv": 140,
