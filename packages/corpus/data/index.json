@@ -6,9 +6,9 @@
   },
   "by_status": {
     "known_missing_proof": 3092,
-    "statement_review": 1928,
+    "statement_review": 1923,
     "solved": 303,
-    "open": 5,
+    "open": 10,
     "needs_statement": 26713
   },
   "by_collection": {
