@@ -8,6 +8,11 @@ Source ingestion, normalization, deduplication, and seed generation for open mat
 - Open or candidate records: 28,647
 - Known results missing a Lean proof: 3,394
 
+## Index and review queue
+
+- `data/index.json` — corpus totals, status/field/collection counts, and OEIS overlap statistics.
+- `data/review-queue.jsonl` — first 500 records queued for statement-fidelity review or triage/formalization.
+
 ## Loaded sources
 
 ### FormalConjectures
