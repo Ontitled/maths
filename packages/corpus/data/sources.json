@@ -9,9 +9,9 @@
       "records": 5327,
       "by_status": {
         "known_missing_proof": 3091,
-        "statement_review": 1923,
+        "statement_review": 1918,
         "solved": 303,
-        "open": 10
+        "open": 15
       },
       "by_source_category": {
         "textbook": 255,
