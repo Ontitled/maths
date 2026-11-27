@@ -1,0 +1,135 @@
+id,class,reason
+oeis-a000001-1-9abae18abfd6,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a000594-2-57bb8ccb41da,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a001438-2-e95ac18c0a53,disproved,Entry says a(n)>=2 for n>6 disproves Euler's conjecture.
+oeis-a002487-1-544f1157d15d,proved_since,Entry states Piesk's conjecture is true and gives the reason/link.
+oeis-a004152-1-3b0c41a4b5b0,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a006012-2-e82347be886d,proved_since,Entry states Callan's conjecture is correct and gives the permutation interpretation.
+oeis-a007504-2-27b4570a754a,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a010909-1-210585092aa7,proved_since,Entry labels the recurrence a theorem and says it was proved with PtoRv.
+oeis-a019469-1-78bad17b5956,proved_since,Entry marks the characterization conjecture as confirmed.
+oeis-a024813-6-c507b5326ae6,disproved,Entry says Barker's recurrence conjecture is false and gives the failing values.
+oeis-a027050-1-4b8c890e4a4e,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a033274-1-0750b32e51e6,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a038098-1-9d12dbca2ea7,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a047658-1-1d9ddc620a0d,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a051159-1-b49d8c1a59ed,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a054391-3-290517f7081d,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a057490-1-b87928cdcb01,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a060322-1-f58899b09251,genuine_open,Ratio-growth conjecture for Collatz stopping-time counts; limit notation is loose but proposition is clear enough.
+oeis-a063074-2-777201316bc1,unclear,Approximation is stated only as 'seems close' without a precise asymptotic claim.
+oeis-a065764-1-aff3f046a54e,noise,Observation about a repeated prime value with a Goormaghtigh-conjecture link; no new conjecture is stated.
+oeis-a067589-2-cb8c06cb2804,genuine_open,OEIS entry context supplies the conjectured statement/formulas following the extracted lead-in; no resolution recorded.
+oeis-a069748-1-cfddc9b0a06f,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a072124-1-6c1c97812f47,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a073688-1-66f108a5f061,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a075612-1-b2558f59c9cd,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a077510-1-f33e0cbd179c,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a079340-1-512dbed44b95,proved_since,Entry says Hickerson's formula was proved by Bhatnagar and Krattenthaler.
+oeis-a081670-1-83618df4b00c,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a083706-1-d7d2639eafdc,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a085614-1-9681a493e66f,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a087600-1-c32228f6cb5a,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a088983-1-1bfe60918495,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a090892-1-6468696e3e34,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a093154-1-d2881890c3ed,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a095280-1-04a098246827,noise,Cross-reference to another entry for generalizations and conjectures; no conjecture stated here.
+oeis-a098275-1-cee6224653db,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a101513-3-d52290353af9,genuine_open,OEIS entry context supplies the conjectured statement/formulas following the extracted lead-in; no resolution recorded.
+oeis-a104457-1-2833fc70ed76,noise,"Historical puzzle quotation, not an open conjecture candidate."
+oeis-a107750-1-f6114d4a019a,genuine_open,OEIS entry context supplies the conjectured statement/formulas following the extracted lead-in; no resolution recorded.
+oeis-a110199-1-dfa4d9683576,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a112994-1-34511b533451,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a116186-1-977115d75fae,noise,Conditional remark assuming Schanuel's conjecture; the record is not itself a conjecture.
+oeis-a119505-1-bd87271c1c5e,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a122245-1-168c99b8dfde,unclear,Wolfram-class classification question with applicability left unclear in the entry.
+oeis-a125312-1-0075da127d15,unclear,Limit statement is too vague/malformed to identify a precise proposition from the entry.
+oeis-a128355-1-5888ce40265a,genuine_open,Entry records unresolved sequence values; treated as a genuine open computational question.
+oeis-a131450-1-f8d46b273855,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a135064-1-c3429af6b22b,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a138098-1-1033ba44f4e9,noise,"Editorial question about a possible table-reversal error, not a mathematical conjecture."
+oeis-a141135-1-f01c70f2fef7,genuine_open,OEIS entry context supplies the conjectured statement/formulas following the extracted lead-in; no resolution recorded.
+oeis-a144743-1-19914acbf280,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a152519-1-2f29cefa8c63,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a156775-1-71089657a0b4,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a160120-1-52b7ec120f44,unclear,Extracted line only says the sequence appears related to powers of 2; proposition is not stated in the sampled record.
+oeis-a163801-1-95875adc9b9b,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a167013-1-4ecdbb2f2c0a,noise,"Definitional interpretation of Feretic's terminology, not a conjecture."
+oeis-a172161-1-79932024b7c4,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a174926-1-85dc3ebdc7c9,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a177113-2-0dd63d45e94a,proved_since,Entry says the conjecture was verified via the stated differential equation for the generating function.
+oeis-a179256-1-457b3fb87d67,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a181630-2-51aa23e31c36,noise,Duplicate-sequence/editorial identification; title already states it duplicates A112310.
+oeis-a183299-1-d60a2fbad0b8,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a186240-1-0d9551886613,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a187810-1-2aac6822a705,genuine_open,Definite conditional conjecture under the twin-prime assumption; unresolved in the entry.
+oeis-a189912-1-8fc914ff746e,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a192480-1-c783988fb0f6,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a195279-1-797f41279bb6,genuine_open,OEIS entry context supplies the conjectured statement/formulas following the extracted lead-in; no resolution recorded.
+oeis-a199836-1-2f62d52b24bd,genuine_open,OEIS entry context supplies the conjectured statement/formulas following the extracted lead-in; no resolution recorded.
+oeis-a202752-1-6159ee92d03f,genuine_open,OEIS entry context supplies the conjectured statement/formulas following the extracted lead-in; no resolution recorded.
+oeis-a205827-2-d5f02b9d16b0,unclear,Asymptotic claim is presented as a graphical 'seems' implication without a precise unresolved statement.
+oeis-a208638-2-e349eb964377,genuine_open,OEIS entry context supplies the conjectured statement/formulas following the extracted lead-in; no resolution recorded.
+oeis-a211309-1-61ac9a4a1a1f,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a213510-1-eb3a8f02c60d,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a215149-1-57a4ed260161,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a217689-1-ac3a28a2ace6,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a219529-1-3840813be1da,proved_since,Entry explicitly says the recurrence conjecture is true and points to a proof.
+oeis-a221471-2-f923d16b185b,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a223954-1-8ef81e9e3bb3,genuine_open,OEIS entry context supplies the conjectured statement/formulas following the extracted lead-in; no resolution recorded.
+oeis-a225605-2-314e673461db,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a227121-1-792651f19bc7,genuine_open,OEIS entry context supplies the conjectured statement/formulas following the extracted lead-in; no resolution recorded.
+oeis-a228042-1-11739f9f830d,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a229064-1-f4a115884d87,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a230362-1-4d1bda5e1200,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a305310-1-6dd944455f92,genuine_open,"Entry states the Markoff uniqueness conjecture, a genuine unresolved problem."
+oeis-a306477-3-f8268f39abf8,genuine_open,Entry only reports verification up to 5*10^8; the underlying conjecture remains unresolved.
+oeis-a307966-1-7d2137c9ff7c,genuine_open,OEIS entry context supplies the conjectured statement/formulas following the extracted lead-in; no resolution recorded.
+oeis-a309011-1-062faf564853,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a310650-1-8e53ab74ce9f,genuine_open,OEIS entry context supplies the conjectured statement/formulas following the extracted lead-in; no resolution recorded.
+oeis-a314460-1-044230197f2c,genuine_open,OEIS entry context supplies the conjectured statement/formulas following the extracted lead-in; no resolution recorded.
+oeis-a317192-2-d35a37740557,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a319903-1-cb53f2bc6b5b,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a321986-1-052c9d43acb7,noise,Remark that a quoted formula appears to be missing divisors; not a conjecture/question candidate.
+oeis-a324037-2-8a4f2bb78db8,noise,Conditional equivalence assuming the Collatz conjecture; no new conjecture stated.
+oeis-a326406-2-09f554ee39dc,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a328179-1-1815197f18b2,genuine_open,"Statement is the Strong Goldbach conjecture itself, a genuine unresolved problem."
+oeis-a329549-1-9e06e32584b2,noise,Report of a finite search for a question posed at A076933; not itself a conjecture in this entry.
+oeis-a331546-1-dabe334b1104,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a333574-1-faaf6ab47523,unclear,Conjecture line is incomplete ('Numbers k such that ...') and does not state the claimed relation.
+oeis-a335435-1-fb05fcfef1bb,noise,"Conditional implication of the prime k-tuples conjecture, not a standalone conjecture."
+oeis-a337253-1-7b63f69657c3,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a338633-1-9979fb1ce01c,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a340497-1-441872b34834,noise,Pointer to a conjectured generating function for another sequence; no statement given.
+oeis-a342321-1-37d39dcd7781,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a344177-1-187269ad2839,genuine_open,OEIS entry context supplies the conjectured statement/formulas following the extracted lead-in; no resolution recorded.
+oeis-a346391-1-c24ca336af4f,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a348168-1-37b414d00475,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a349954-1-478fcc858ec4,noise,Parity conclusion derived assuming Collatz termination; not a standalone conjecture.
+oeis-a351538-1-58059d576441,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a352939-1-247e0cf0dbb3,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a354903-1-8d0b9af9a9c2,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a356716-1-0c185c1d3b37,genuine_open,OEIS entry context supplies the conjectured statement/formulas following the extracted lead-in; no resolution recorded.
+oeis-a357985-1-eb12ba67e531,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a359702-1-ddb12abcbbe4,unclear,Conditional empirical observation about Fermat primes; entry does not state a precise conjecture.
+oeis-a361733-1-1be88c731e74,noise,"Vague qualitative observation (chaotic but increasing), not a definite conjecture."
+oeis-a363148-1-bc8e324ef64b,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a364304-3-987af7f67c9f,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a365861-1-acb6a345c27b,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a368748-1-cc1d977c6ef3,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a371561-1-c9ae62703216,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a373545-1-afa293ebad4f,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a375472-1-090e6328877c,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a377193-1-2691dd433fa3,genuine_open,OEIS entry context supplies the conjectured statement/formulas following the extracted lead-in; no resolution recorded.
+oeis-a379670-2-123b464e1a2e,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a381356-1-40d6f46aff11,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a383652-1-a5a5fa854dcf,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a386539-1-759932f09697,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a388012-1-bd3805af6a8b,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a390791-1-f645b6fb1355,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a392775-1-349daaed952b,genuine_open,OEIS entry context supplies the conjectured statement/formulas following the extracted lead-in; no resolution recorded.
+oeis-a394926-1-5120c4f7eb6d,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a396808-4-b54e5fe05898,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a398132-1-c583da4339a4,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a400277-1-481accf49fec,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
+oeis-a402155-1-224c4405210a,genuine_open,"Entry states an unresolved conjecture/question with no proof, disproof, or resolution recorded."
