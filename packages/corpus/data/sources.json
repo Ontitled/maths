@@ -10,8 +10,8 @@
       "by_status": {
         "solved": 308,
         "known_missing_proof": 3086,
-        "statement_review": 1911,
-        "open": 22
+        "statement_review": 1905,
+        "open": 28
       },
       "by_source_category": {
         "textbook": 255,
@@ -57,7 +57,7 @@
   ],
   "totals": {
     "records": 32041,
-    "open_or_candidate": 28622,
+    "open_or_candidate": 28621,
     "known_missing_proof": 3093
   }
 }
