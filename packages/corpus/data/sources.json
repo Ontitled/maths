@@ -32,10 +32,10 @@
       ],
       "records": 26627,
       "by_status": {
-        "needs_statement": 26571,
-        "solved": 3,
-        "known_missing_proof": 25,
-        "archived": 28
+        "needs_statement": 26567,
+        "solved": 5,
+        "known_missing_proof": 26,
+        "archived": 29
       },
       "by_confidence": {
         "high": 10766,
@@ -57,7 +57,7 @@
   ],
   "totals": {
     "records": 32041,
-    "open_or_candidate": 28591,
-    "known_missing_proof": 3110
+    "open_or_candidate": 28587,
+    "known_missing_proof": 3111
   }
 }
