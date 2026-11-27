@@ -32,8 +32,8 @@
       ],
       "records": 26627,
       "by_status": {
-        "needs_statement": 26602,
-        "solved": 2,
+        "needs_statement": 26601,
+        "solved": 3,
         "archived": 16,
         "known_missing_proof": 7
       },
