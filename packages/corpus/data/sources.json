@@ -8,8 +8,8 @@
       "dataset": "formal-conjectures.jsonl",
       "records": 5327,
       "by_status": {
-        "solved": 306,
-        "known_missing_proof": 3088,
+        "solved": 308,
+        "known_missing_proof": 3086,
         "statement_review": 1911,
         "open": 22
       },
@@ -58,6 +58,6 @@
   "totals": {
     "records": 32041,
     "open_or_candidate": 28622,
-    "known_missing_proof": 3095
+    "known_missing_proof": 3093
   }
 }

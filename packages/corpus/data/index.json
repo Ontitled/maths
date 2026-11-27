@@ -5,8 +5,8 @@
     "open_or_candidate": 28622
   },
   "by_status": {
-    "solved": 309,
-    "known_missing_proof": 3095,
+    "solved": 311,
+    "known_missing_proof": 3093,
     "statement_review": 1911,
     "open": 22,
     "needs_statement": 26688,
