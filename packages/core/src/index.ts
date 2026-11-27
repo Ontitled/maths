@@ -17,7 +17,7 @@ export interface ProblemSummary {
   title: string;
   field: string;
   status: ProblemStatus;
-  difficulty: number;
+  difficulty: number | null;
   leanReady: boolean;
   prizeUsd?: number;
 }

@@ -1,0 +1,38 @@
+{
+  "sources": [
+    {
+      "name": "FormalConjectures",
+      "repository": "google-deepmind/formal-conjectures",
+      "commit": "f606af160664c5a10952e9a957b100a1cd45bbeb",
+      "license": "Apache-2.0",
+      "records": 5327,
+      "by_status": {
+        "known_missing_proof": 3394,
+        "statement_review": 1933
+      },
+      "by_source_category": {
+        "textbook": 255,
+        "research solved": 3139,
+        "research open": 1933
+      },
+      "by_collection": {
+        "Arxiv": 140,
+        "Books": 42,
+        "ErdosProblems": 3007,
+        "GreensOpenProblems": 313,
+        "HilbertProblems": 9,
+        "Kourovka": 11,
+        "LittProblems": 4,
+        "Mathoverflow": 30,
+        "Millennium": 25,
+        "OEIS": 603,
+        "OpenQuantumProblems": 50,
+        "OptimizationConstants": 34,
+        "Other": 41,
+        "Paper": 235,
+        "Wikipedia": 717,
+        "WrittenOnTheWallII": 66
+      }
+    }
+  ]
+}

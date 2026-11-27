@@ -2,6 +2,10 @@
 
 Maths should only ingest problems with clear provenance and compatible reuse terms.
 
+## Loaded sources
+
+- **FormalConjectures** (`google-deepmind/formal-conjectures`, Apache-2.0): first corpus load, 5,327 records from commit `f606af160664c5a10952e9a957b100a1cd45bbeb`. Research-open records enter as `statement_review`; research-solved and textbook records enter as `known_missing_proof`.
+
 ## Candidate source classes
 
 - Erdős problem collections.
