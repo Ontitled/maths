@@ -5,8 +5,9 @@ Source ingestion, normalization, deduplication, and seed generation for open mat
 ## Totals
 
 - Records: 32,041
-- Open or candidate records: 28,647
-- Known results missing a Lean proof: 3,394
+- Open or candidate records: 28,646
+- Known results missing a Lean proof: 3,092
+- Solved with complete upstream Lean proofs: 303
 
 ## Index and review queue
 

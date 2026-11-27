@@ -146,6 +146,18 @@ def ingest(source_root: Path, commit: str) -> list[dict]:
                 continue
             theorem_name = decl.group(2)
             statement = extract_statement(text, decl.start())
+            proof_body = text[decl.start():]
+            body_start = proof_body.find(":=")
+            proof_body = proof_body[body_start + 2:] if body_start != -1 else ""
+            next_decl = re.search(
+                r"\n(theorem|lemma|def|@\[|end|namespace|section)\b", proof_body
+            )
+            if next_decl:
+                proof_body = proof_body[:next_decl.start()]
+            proof_complete = not re.search(r"\bsorry\b|\badmit\b", proof_body)
+            status = STATUS_BY_CATEGORY[category]
+            if category in ("research solved", "textbook") and proof_complete:
+                status = "solved"
             statement_hash = hashlib.sha256(statement.encode("utf-8")).hexdigest()
             record_id = "fc-" + slugify(rel.removesuffix(".lean") + "-" + theorem_name)
             if record_id in seen:
@@ -158,7 +170,7 @@ def ingest(source_root: Path, commit: str) -> list[dict]:
                     "variant": theorem_name,
                     "field": field_for(ams_codes, source_category),
                     "ams_codes": ams_codes,
-                    "status": STATUS_BY_CATEGORY[category],
+                    "status": status,
                     "source_category": category,
                     "question_type": (
                         "value"

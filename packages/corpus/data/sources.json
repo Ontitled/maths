@@ -8,8 +8,9 @@
       "dataset": "formal-conjectures.jsonl",
       "records": 5327,
       "by_status": {
-        "known_missing_proof": 3394,
+        "known_missing_proof": 3091,
         "statement_review": 1928,
+        "solved": 303,
         "open": 5
       },
       "by_source_category": {
@@ -31,7 +32,8 @@
       ],
       "records": 26627,
       "by_status": {
-        "needs_statement": 26627
+        "needs_statement": 26626,
+        "known_missing_proof": 1
       },
       "by_confidence": {
         "high": 10766,
@@ -53,7 +55,7 @@
   ],
   "totals": {
     "records": 32041,
-    "open_or_candidate": 28647,
-    "known_missing_proof": 3394
+    "open_or_candidate": 28646,
+    "known_missing_proof": 3092
   }
 }
